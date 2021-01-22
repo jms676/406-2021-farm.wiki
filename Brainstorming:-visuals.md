@@ -1,0 +1,1 @@
+Here is where we'll store our ideas for visual aspects.  Will likely need to be broken into subpages.

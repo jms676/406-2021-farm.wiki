@@ -1,0 +1,1 @@
+Here's where we'll put our ideas for game mechanics and interactions.

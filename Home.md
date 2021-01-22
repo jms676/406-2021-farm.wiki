@@ -4,5 +4,5 @@ CMPT 406 Game Design Project.
 
 ### Brainstorming and Ideation pages
 
-[Visual Design](brainstorming:-visual)
-[Mechanical Design](brainstorming:-mechanical)
+[Visual Design](brainstorming:-visuals)
+[Mechanical Design](brainstorming:-mechanics)
